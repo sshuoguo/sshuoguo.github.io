@@ -1,0 +1,37 @@
+/* The homepage portrait floats beside the introduction and following sections. */
+#toptitle:has(#subtitle > img) { border-bottom: 0; }
+#toptitle #subtitle { margin-top: .85em; line-height: 1.3; }
+#subtitle > img {
+  float: right;
+  width: clamp(9rem, 15vw, 12.8rem);
+  height: auto;
+  margin: -1.5em 0 1em clamp(1.25rem, 3vw, 2.5rem);
+}
+#subtitle:has(> img)::after {
+  content: "";
+  display: flow-root;
+  margin-top: .6em;
+  border-bottom: 3px double gray;
+}
+#toptitle:has(#subtitle > img) ~ h2 { display: flow-root; }
+#layout-content > p > img { display: block; width: min(100%, 680px); height: auto; }
+.MJXc-display { overflow-x: auto; overflow-y: hidden; padding-block: .2em; }
+
+#short-cv {
+  border: 0;
+  font-family: "Times New Roman", Times, serif;
+  line-height: 1.15;
+}
+#short-cv td {
+  border: 0;
+  padding: .15em .2em;
+  text-align: left;
+  vertical-align: top;
+}
+#short-cv .c1 { white-space: nowrap; padding-right: .5em; }
+
+@media screen and (max-width: 760px) {
+  #subtitle > img { width: clamp(4.5rem, 23vw, 8rem); margin: -2.25em 0 .4em .8em; }
+  #layout-content { overflow-wrap: anywhere; }
+  ul { padding-left: 1.4em; }
+}
