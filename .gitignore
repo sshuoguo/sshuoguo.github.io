@@ -1,21 +1,16 @@
-# Editing sources stay local. GitHub Pages serves the generated HTML.
-*.md
-*.jemdoc
+# Ignore files by default. Keep directories open so Git can find nested PDFs.
+*
+!*/
 
-# Keep local photos private.
-Pic/*
+# Repository rules and GitHub Pages configuration.
+!/.gitignore
+!/.nojekyll
 
-# Local Python and macOS files.
-__pycache__/
-*.py[cod]
-.DS_Store
+# Homepage and its local assets. Add new page assets here by exact path.
+!/index.html
+!/jemdoc.css
+!/layout.css
+!/image.png
 
-# LaTeX source and build artefacts stay local.  PDFs remain publishable.
-*.tex
-*.aux
-*.fdb_latexmk
-*.fls
-*.log
-*.out
-*.synctex.gz
-*.xdv
+# PDFs at any depth, including CV/CV.pdf.
+!*.[pP][dD][fF]
