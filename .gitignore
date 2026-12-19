@@ -2,9 +2,8 @@
 *.md
 *.jemdoc
 
-# Only the photo used by the blog belongs to the site.
+# Keep local photos private.
 Pic/*
-!Pic/budapest.png
 
 # Local Python and macOS files.
 __pycache__/
